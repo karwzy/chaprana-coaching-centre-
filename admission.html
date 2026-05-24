@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission Form — Chaprana Coaching Centre</title>
+  <meta name="description" content="Apply online for offline classroom batches or personalized home tuitions at Chaprana Coaching Centre. Submit your registration now!">
+  
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <!-- SEO Meta Tags & Open Graph -->
+  <meta name="keywords" content="Chaprana Coaching Centre, best coaching in Meerut, offline coaching Meerut, NEET coaching Meerut, JEE coaching, home tuitions Meerut, UP board coaching, CBSE board coaching, classes 1 to 12 coaching">
+  <meta name="author" content="Chaprana Coaching Centre">
+  <meta property="og:title" content="Chaprana Coaching Centre — Top Rated Academy">
+  <meta property="og:description" content="Providing premium offline coaching and personalized home tuitions in Meerut for Classes 1 to 12, NEET, JEE, and NDA.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Structured Data / JSON-LD for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Chaprana Coaching Centre",
+    "description": "Premium offline coaching and home tuitions for Classes 1 to 12, NEET, JEE, and NDA.",
+    "telephone": "+91-9719677735",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Naveen Hostel, Mawana Rd, Kaseru Buxar, Rakshapuram",
+      "addressLocality": "Meerut",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "250001",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+     STICKY NAVIGATION HEADER
+     ========================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-text">
+          <span class="logo-title">Chaprana</span>
+          <span class="logo-subtitle">Coaching Centre</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="reviews.html" class="nav-link">Reviews</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-cta">
+        <a href="admission.html" class="btn btn-primary btn-sm btn-admission">
+          <i class="fa-solid fa-graduation-cap"></i> Admissions Open
+        </a>
+        <button class="nav-toggle" aria-label="Toggle Navigation">
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Layout -->
+  <div class="nav-overlay"></div>
+  <div class="mobile-nav">
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="reviews.html" class="mobile-nav-link">Reviews</a>
+      <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+    </div>
+    <div class="mobile-nav-cta">
+      <a href="admission.html" class="btn btn-primary btn-admission" style="width: 100%;">
+        <i class="fa-solid fa-graduation-cap"></i> Admissions Open
+      </a>
+    </div>
+  </div>
+
+  <!-- ==========================================
+     BREADCRUMB & HERO PAGE BANNER
+     ========================================== -->
+  <section class="section section-bg" style="padding-top: 9rem; padding-bottom: 4rem; text-align: center;">
+    <div class="container">
+      <h1 style="font-size: 2.75rem; margin-bottom: 0.5rem; color: var(--text-dark);">Admission Registration</h1>
+      <p style="color: var(--text-mid); max-width: 600px; margin: 0 auto 1.5rem auto; font-size: 1.1rem;">
+        Take the first step towards academic heights. Fill out this registration form to secure your free trial classes.
+      </p>
+      <div style="font-size: 0.9rem; font-weight: 500; color: var(--text-light);">
+        <a href="index.html" style="color: var(--accent);">Home</a> &nbsp;/&nbsp; <span style="color: var(--text-mid);">Admission</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+     REGISTRATION FORM CONTAINER
+     ========================================== -->
+  <section class="section">
+    <div class="container" style="max-width: 750px;">
+      
+      <form id="admission-form" style="background-color: var(--bg); padding: 3.5rem 3rem; border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 1.5rem;">
+        
+        <div style="text-align: center; margin-bottom: 1.5rem;">
+          <h2 style="font-size: 1.85rem; margin-bottom: 0.5rem; color: var(--text-dark);">Academic Application</h2>
+          <span class="badge badge-success"><i class="fa-solid fa-circle-exclamation"></i> 3-Day Free trial batched registration</span>
+        </div>
+
+        <!-- Row 1: Name and Phone -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="stud-name">Student Full Name *</label>
+            <input type="text" id="stud-name" name="name" required class="form-control" placeholder="Enter student name...">
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="stud-phone">Parent Phone Number *</label>
+            <input type="tel" id="stud-phone" name="phone" required class="form-control" placeholder="10-digit mobile number...">
+          </div>
+        </div>
+
+        <!-- Row 2: Grade and Course -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="stud-grade">Student Class / Grade *</label>
+            <select id="stud-grade" name="grade" required class="form-control" style="appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=\"%23475569\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 10l5 5 5-5z\"/></svg>'); background-repeat: no-repeat; background-position: right 12px center;">
+              <option value="" disabled selected>Select class...</option>
+              <option value="Class 1-8 (Foundation)">Class 1 - 8 (Foundation)</option>
+              <option value="Class 9 (Boards Prep)">Class 9 (Boards Prep)</option>
+              <option value="Class 10 (Boards Prep)">Class 10 (Boards Prep)</option>
+              <option value="Class 11 (Senior Boards)">Class 11 (Senior Boards)</option>
+              <option value="Class 12 (Senior Boards)">Class 12 (Senior Boards)</option>
+              <option value="NEET Medical Entrance">NEET Medical Entrance</option>
+              <option value="JEE Engineering Entrance">JEE Engineering Entrance</option>
+              <option value="NDA Defence Prep">NDA Defence Prep</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="stud-course">Preferred Study Mode *</label>
+            <select id="stud-course" name="mode" required class="form-control" style="appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=\"%23475569\" height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 10l5 5 5-5z\"/></svg>'); background-repeat: no-repeat; background-position: right 12px center;">
+              <option value="" disabled selected>Select learning mode...</option>
+              <option value="Offline Classroom Batch">Regular Offline Classroom Batch</option>
+              <option value="Personal Home Tuition">One-on-One Home Tuition Tutor</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Custom course field -->
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="stud-stream">Course Interested *</label>
+          <input type="text" id="stud-stream" name="course" required class="form-control" placeholder="e.g. Mathematics, Physics, PCB, PCM, NDA Foundation...">
+        </div>
+
+        <!-- Optional message -->
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="stud-message">Additional Query / Details (Optional)</label>
+          <textarea id="stud-message" name="message" class="form-control" rows="4" placeholder="Write any specific syllabus expectations or home tuition timing preferences..."></textarea>
+        </div>
+
+        <!-- Dual Submit buttons group -->
+        <div style="display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap;">
+          <button type="submit" class="btn btn-primary btn-lg" style="flex: 1.1; min-width: 200px;"><i class="fa-solid fa-graduation-cap"></i> Submit Application</button>
+          <button type="button" id="submit-wa-btn" class="btn btn-whatsapp btn-lg" style="flex: 0.9; min-width: 200px;"><i class="fa-brands fa-whatsapp"></i> Submit via WhatsApp</button>
+        </div>
+
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+     FOOTER SEGMENT
+     ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Brand Info -->
+      <div class="footer-brand">
+        <h3>Chaprana Coaching</h3>
+        <p>
+          Your Success Is Our Mission. Providing premium offline coaching and personalized home tuitions for students in classes 1 to 12, NEET, JEE, and NDA examinations.
+        </p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/sumit_chaprana_gurjar_" target="_blank" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+      
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="index.html">Home</a></li>
+          <li class="footer-link"><a href="courses.html">Courses</a></li>
+          <li class="footer-link"><a href="reviews.html">Reviews</a></li>
+          <li class="footer-link"><a href="gallery.html">Gallery</a></li>
+          <li class="footer-link"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Courses Links -->
+      <div>
+        <h4 class="footer-col-title">Popular Programs</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="courses.html">Classes 9–10 Foundation</a></li>
+          <li class="footer-link"><a href="courses.html">Classes 11–12 Boards</a></li>
+          <li class="footer-link"><a href="courses.html">NEET Prep Batches</a></li>
+          <li class="footer-link"><a href="courses.html">JEE Main & Advanced</a></li>
+          <li class="footer-link"><a href="courses.html">NDA Foundation</a></li>
+          <li class="footer-link"><a href="courses.html">Home Tuitions</a></li>
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div>
+        <h4 class="footer-col-title">Contact Info</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Naveen Hostel, Mawana Rd, Kaseru Buxar, Rakshapuram, Meerut, Uttar Pradesh 250001</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>97196 77735</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@chapranacoaching.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Copyright bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p style="margin: 0;">&copy; <span id="copyright-year">2026</span> Chaprana Coaching Centre. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>

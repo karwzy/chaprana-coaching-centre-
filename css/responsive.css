@@ -1,0 +1,89 @@
+/* ==========================================
+   GLOBAL RESPONSIVE UTILITIES & OVERRIDES
+   ========================================== */
+
+/* Large Tablets & Desktop Padding Fixes */
+@media (max-width: 1200px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+/* Medium Tablets & iPads (Landscape & Portrait) */
+@media (max-width: 991px) {
+  html {
+    font-size: 14px;
+  }
+  
+  .section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  
+  .section-header {
+    margin-bottom: 2.5rem;
+  }
+  
+  .grid-3, .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* Small Tablets & Large Phones (Portrait) */
+@media (max-width: 768px) {
+  .section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+  
+  .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .section-header h2 {
+    font-size: 1.85rem;
+  }
+}
+
+/* Very Small Mobile Devices */
+@media (max-width: 480px) {
+  html {
+    font-size: 13px;
+  }
+  
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  
+  .btn {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+  }
+  
+  .btn-sm {
+    width: auto;
+  }
+  
+  .section-header h2 {
+    font-size: 1.65rem;
+  }
+}
+
+/* iOS Safe Areas & Specific Height Constraints */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .mobile-nav {
+    padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+  }
+  
+  .whatsapp-btn {
+    bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+}

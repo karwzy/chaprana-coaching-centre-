@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery — Chaprana Coaching Centre</title>
+  <meta name="description" content="Browse through real photos of classrooms, study spaces, seminar events, smart boards, and topper achievements at Chaprana Coaching Centre.">
+  
+  <!-- FontAwesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <!-- SEO Meta Tags & Open Graph -->
+  <meta name="keywords" content="Chaprana Coaching Centre, best coaching in Meerut, offline coaching Meerut, NEET coaching Meerut, JEE coaching, home tuitions Meerut, UP board coaching, CBSE board coaching, classes 1 to 12 coaching">
+  <meta name="author" content="Chaprana Coaching Centre">
+  <meta property="og:title" content="Chaprana Coaching Centre — Top Rated Academy">
+  <meta property="og:description" content="Providing premium offline coaching and personalized home tuitions in Meerut for Classes 1 to 12, NEET, JEE, and NDA.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Structured Data / JSON-LD for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Chaprana Coaching Centre",
+    "description": "Premium offline coaching and home tuitions for Classes 1 to 12, NEET, JEE, and NDA.",
+    "telephone": "+91-9719677735",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Naveen Hostel, Mawana Rd, Kaseru Buxar, Rakshapuram",
+      "addressLocality": "Meerut",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "250001",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================
+     STICKY NAVIGATION HEADER
+     ========================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-text">
+          <span class="logo-title">Chaprana</span>
+          <span class="logo-subtitle">Coaching Centre</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="reviews.html" class="nav-link">Reviews</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-cta">
+        <a href="admission.html" class="btn btn-primary btn-sm btn-admission">
+          <i class="fa-solid fa-graduation-cap"></i> Admissions Open
+        </a>
+        <button class="nav-toggle" aria-label="Toggle Navigation">
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+          <span class="burger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu Layout -->
+  <div class="nav-overlay"></div>
+  <div class="mobile-nav">
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="courses.html" class="mobile-nav-link">Courses</a>
+      <a href="reviews.html" class="mobile-nav-link">Reviews</a>
+      <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+    </div>
+    <div class="mobile-nav-cta">
+      <a href="admission.html" class="btn btn-primary btn-admission" style="width: 100%;">
+        <i class="fa-solid fa-graduation-cap"></i> Admissions Open
+      </a>
+    </div>
+  </div>
+
+  <!-- ==========================================
+     BREADCRUMB & HERO PAGE BANNER
+     ========================================== -->
+  <section class="section section-bg" style="padding-top: 9rem; padding-bottom: 4rem; text-align: center;">
+    <div class="container">
+      <h1 style="font-size: 2.75rem; margin-bottom: 0.5rem; color: var(--text-dark);">Photo Gallery</h1>
+      <p style="color: var(--text-mid); max-width: 600px; margin: 0 auto 1.5rem auto; font-size: 1.1rem;">
+        Explore our modern offline classroom hubs, seminar highlights, and award-winning student celebrations.
+      </p>
+      <div style="font-size: 0.9rem; font-weight: 500; color: var(--text-light);">
+        <a href="index.html" style="color: var(--accent);">Home</a> &nbsp;/&nbsp; <span style="color: var(--text-mid);">Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+     GALLERY GRID & DYNAMIC TABS FILTERS
+     ========================================== -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Filter Button Tabs -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="classroom">Classroom</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="achievements">Achievements</button>
+      </div>
+
+      <!-- Gallery Photo Grid -->
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="all">
+          <img src="images/photo1.jpg" alt="Chaprana Coaching Center Photo 1">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo2.jpg" alt="Chaprana Coaching Center Photo 2">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo3.jpg" alt="Chaprana Coaching Center Photo 3">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo4.jpg" alt="Chaprana Coaching Center Photo 4">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo5.jpg" alt="Chaprana Coaching Center Photo 5">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo6.jpg" alt="Chaprana Coaching Center Photo 6">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo7.jpg" alt="Chaprana Coaching Center Photo 7">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo8.jpg" alt="Chaprana Coaching Center Photo 8">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo9.jpg" alt="Chaprana Coaching Center Photo 9">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo10.jpg" alt="Chaprana Coaching Center Photo 10">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo11.jpg" alt="Chaprana Coaching Center Photo 11">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo12.jpg" alt="Chaprana Coaching Center Photo 12">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo13.jpg" alt="Chaprana Coaching Center Photo 13">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo14.jpg" alt="Chaprana Coaching Center Photo 14">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo15.jpg" alt="Chaprana Coaching Center Photo 15">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo16.jpg" alt="Chaprana Coaching Center Photo 16">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>        <div class="gallery-item" data-category="all">
+          <img src="images/photo17.jpg" alt="Chaprana Coaching Center Photo 17">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+            <div class="gallery-info">
+              <h4 class="gallery-title">Chaprana Campus</h4>
+              <span class="gallery-category">Gallery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+     FULL-SCREEN LIGHTBOX WINDOW MODAL
+     ========================================== -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-btn lightbox-prev" aria-label="Previous Image">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <div class="lightbox-content-wrapper">
+      <img src="" alt="Lightbox Zoom View" class="lightbox-img">
+      <div class="lightbox-caption">
+        <h4 class="lightbox-title">Image Title</h4>
+        <span class="lightbox-category">Image Category</span>
+      </div>
+    </div>
+    <button class="lightbox-btn lightbox-next" aria-label="Next Image">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================
+     FOOTER SEGMENT
+     ========================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Brand Info -->
+      <div class="footer-brand">
+        <h3>Chaprana Coaching</h3>
+        <p>
+          Your Success Is Our Mission. Providing premium offline coaching and personalized home tuitions for students in classes 1 to 12, NEET, JEE, and NDA examinations.
+        </p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/sumit_chaprana_gurjar_" target="_blank" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer-social-icon" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+      </div>
+      
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="index.html">Home</a></li>
+          <li class="footer-link"><a href="courses.html">Courses</a></li>
+          <li class="footer-link"><a href="reviews.html">Reviews</a></li>
+          <li class="footer-link"><a href="gallery.html">Gallery</a></li>
+          <li class="footer-link"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Courses Links -->
+      <div>
+        <h4 class="footer-col-title">Popular Programs</h4>
+        <ul class="footer-links">
+          <li class="footer-link"><a href="courses.html">Classes 9–10 Foundation</a></li>
+          <li class="footer-link"><a href="courses.html">Classes 11–12 Boards</a></li>
+          <li class="footer-link"><a href="courses.html">NEET Prep Batches</a></li>
+          <li class="footer-link"><a href="courses.html">JEE Main & Advanced</a></li>
+          <li class="footer-link"><a href="courses.html">NDA Foundation</a></li>
+          <li class="footer-link"><a href="courses.html">Home Tuitions</a></li>
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div>
+        <h4 class="footer-col-title">Contact Info</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Naveen Hostel, Mawana Rd, Kaseru Buxar, Rakshapuram, Meerut, Uttar Pradesh 250001</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>97196 77735</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@chapranacoaching.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Copyright bottom -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p style="margin: 0;">&copy; <span id="copyright-year">2026</span> Chaprana Coaching Centre. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>
